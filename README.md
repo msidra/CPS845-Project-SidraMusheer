@@ -1,4 +1,4 @@
-# 🧸 SugarPlush 🎀
+# 🧸 SugarPlush
 
 ## Project Description
 
